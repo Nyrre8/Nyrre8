@@ -6,14 +6,14 @@ Domain expertise in credit underwriting, KALP calculations, Swedish mortgage len
 Additional background in private investment advisory.
 
 ## Current tech
-- Java, Kotlin, Spring Boot
-- MySQL, MongoDB
-- Git, Gradle
+- Java, Kotlin, Spring Boot, Maven, Gradle
+- MySQL, MongoDB, PostgreSQL
+- Git
 
 ## Currently working on
 - Front end at school
 - Advent of code
-- Credit decision system (Java, Spring Boot, REST API)
+- Credit decision system (Java, Spring Boot, REST API, PostgreSQL)
 
 ## LinkedIn
 https://www.linkedin.com/in/nybergerik/
